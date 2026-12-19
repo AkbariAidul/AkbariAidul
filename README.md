@@ -16,14 +16,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=akbariaidul&show_icons=true&hide_border=true&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=akbariaidul&show_icons=true&hide_border=true&theme=github_light">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=akbariaidul&show_icons=true&hide_border=true&theme=github_light" alt="Aidul Akbari's GitHub stats">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=akbariaidul&show_icons=true&hide_border=true&rank_icon=github&ring_color=58a6ff&card_width=437&bg_color=00000000&title_color=f0f6fc&text_color=8b949e&icon_color=58a6ff&custom_title=GitHub%20Stats">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=akbariaidul&show_icons=true&hide_border=true&rank_icon=github&ring_color=0969da&card_width=437&bg_color=00000000&title_color=1f2328&text_color=57606a&icon_color=0969da&custom_title=GitHub%20Stats">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=akbariaidul&show_icons=true&hide_border=true&rank_icon=github&ring_color=0969da&card_width=437&bg_color=00000000&title_color=1f2328&text_color=57606a&icon_color=0969da&custom_title=GitHub%20Stats" alt="Aidul Akbari's GitHub stats">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=akbariaidul&layout=compact&hide_border=true&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=akbariaidul&layout=compact&hide_border=true&theme=github_light">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akbariaidul&layout=compact&hide_border=true&theme=github_light" alt="Most used languages">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=akbariaidul&layout=compact&hide_border=true&langs_count=6&card_width=370&bg_color=00000000&title_color=f0f6fc&text_color=8b949e&custom_title=Top%20Languages">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=akbariaidul&layout=compact&hide_border=true&langs_count=6&card_width=370&bg_color=00000000&title_color=1f2328&text_color=57606a&custom_title=Top%20Languages">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akbariaidul&layout=compact&hide_border=true&langs_count=6&card_width=370&bg_color=00000000&title_color=1f2328&text_color=57606a&custom_title=Top%20Languages" alt="Top languages">
   </picture>
 </p>
 
