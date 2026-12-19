@@ -27,6 +27,14 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=akbariaidul&hide_border=true&background=00000000&ring=58a6ff&fire=58a6ff&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&stroke=30363d">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=akbariaidul&hide_border=true&background=00000000&ring=0969da&fire=0969da&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=0969da&sideLabels=57606a&dates=57606a&stroke=d0d7de">
+    <img src="https://streak-stats.demolab.com/?user=akbariaidul&hide_border=true&background=00000000&ring=0969da&fire=0969da&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=0969da&sideLabels=57606a&dates=57606a&stroke=d0d7de" alt="GitHub streak stats">
+  </picture>
+</p>
+
 ## Contributions
 
 <p align="center">
